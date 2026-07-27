@@ -1,5 +1,6 @@
 # ETHEREUM-AND-NYC-TAXI-DATA-ANALYSIS
-# Big Data Analytics: NYC Taxi & Ethereum Blockchain Processing with PySpark
+
+Big Data Analytics: NYC Taxi & Ethereum Blockchain Processing with PySpark
 
 This repository contains PySpark and GraphFrames pipelines for large-scale data ingestion, ETL, aggregation, and graph network analysis on two primary datasets: NYC Taxi Trip Data (Yellow and Green) and Ethereum Blockchain Data (Blocks and Transactions).
 
