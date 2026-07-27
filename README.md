@@ -30,7 +30,7 @@ This repository contains PySpark and GraphFrames pipelines for large-scale data 
   * Converted raw UNIX timestamps to daily calendar dates.
   * Joined transaction and block logs to measure daily block counts and active unique senders (`from_address`).
 * **Transaction Fee Metrics (October 2015):** 
-  * Calculated total daily transaction fees in wei ($\text{gas} \times \text{gas\_price}$) for initial transactions (`transaction_index == 0`).
+  * Calculated total daily transaction fees in wei (`gas` * `gas_price`) for initial transactions (`transaction_index == 0`).
   * Aggregated and exported daily transaction fee metrics to S3 for time-series visualisation.
 
 ---
